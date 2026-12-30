@@ -1,17 +1,18 @@
-primary_name: "Your Name"
+primary_name: "Chenxin Yu"
 secondary_name: ""
-navbar_name: "Your Name"
+navbar_name: "Chenxin Yu"
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
+- name: Ph.D. Student
+  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name: University of Maryland, College Park
   logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
 
 
-email: "your@email.com"
+email: "cy1229@umd.edu"
 # cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
+# gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
+github: ycxyork
 twitter: your_twitter_id  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
 # orcid: 0000-0000-0000-0000
@@ -19,29 +20,33 @@ twitter: your_twitter_id  # Do not include the '@' symbol
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+  I am a first-year Ph.D. student in Computer Science at the University of Maryland, College Park.
+  </p>
+  My research interests include 3D/4D scene reconstruction and understanding, visual representation learning, and multimodal large language models. I am particularly interested in modeling the geometry and semantics of dynamic environments and understanding how MLLMs use visual evidence for reasoning. Previously, I worked on visual representations in diffusion models.
   </p>
   <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+  Before joining UMD, I received my master's degree from <a href="https://www.cs.cornell.edu/" target="_blank">Cornell University</a>, where I was fortunate to work with Prof. <a href="https://www.cs.cornell.edu/~kilian/" target="_blank">Kilian Q. Weinberger</a> and Prof. <a href="https://www.cs.cornell.edu/~bharathh/" target="_blank">Bharath Hariharan</a> on my master's project. Prior to that, I earned my bachelor's degree from Fudan University under the supervision of Prof. <a href="http://qizhang.info/index.html" target="_blank">Qi Zhang</a>.
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
+portrait_url: /assets/images/photos/ycx_hd.jpg
 portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+  Taken at Horseshoe Bend in December 2025.
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
+- name: University of Maryland, College Park
+  logo: /assets/images/badges/umd.svg
   position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
+    Department of Computer Science <br>
     Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
+  date: Sep. 2026 - present
+- name: Cornell University
+  logo: /assets/images/badges/cornell.svg
+  position: M.Eng. in Computer Science
+  date: Aug. 2025 - June. 2026
+- name: Fudan University
+  logo: /assets/images/badges/fudan.svg
+  position: B.S. in Computer Science and Technology
+  date: Sep. 2021 - June. 2025
 
 # experience:
 # - name: Peking University
@@ -49,10 +54,10 @@ education:
 #   position: Research Intern
 #   date: Sep. 2019 - Jul. 2021
 
-awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+# awards:
+# - name: Award Name 2
+#   date: 2024
+# - name: Award Name 1 
+#   date: 2021
+# - name: A quick brown fox jumps over the lazy dog and runs away award
+#   date: 2021

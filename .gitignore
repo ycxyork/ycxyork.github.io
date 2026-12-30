@@ -8,3 +8,25 @@ vendor/
 Gemfile.lock
 
 .DS_Store
+
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby
+.bundle/
+vendor/bundle/
+
+# Operating system
+Thumbs.db
+desktop.ini
+
+# Local environment
+.env
+.env.local
+
+# Editor
+.vscode/
+.idea/

@@ -54,6 +54,24 @@ education:
 #   position: Research Intern
 #   date: Sep. 2019 - Jul. 2021
 
+internship:
+  - name: Xiaohongshu (RedNote)
+    #logo: /assets/images/badges/xiaohongshu.svg
+    dept: "Multimodal Algorithms Team"
+    position: "Research Intern, Music Foundation Models"
+    date: "Aug. 2024 - June. 2025"
+
+teaching:
+  - name: "CMSC 451 Sec 101 — Design and Analysis of Computer Algorithms"
+    position: "Teaching Assistant with Prof. Laxman Dhulipala, University of Maryland"
+    date: "Fall 2026"
+  - name: "CMSC 451 Sec 301 — Design and Analysis of Computer Algorithms"
+    position: "Teaching Assistant with Prof. Runzhou Tao, University of Maryland"
+    date: "Fall 2026"
+  - name: "CS 1700 — Understanding Artificial Intelligence"
+    position: "Teaching Assistant with Prof. Haym Hirsh, Cornell University"
+    date: "Spring 2026"
+
 # awards:
 # - name: Award Name 2
 #   date: 2024
